@@ -309,7 +309,7 @@ export const content: Record<Lang, Content> = {
       degree: {
         title: 'Ciência da Computação',
         place: 'Faculdade Ideal Wyden, Belém',
-        status: '4º semestre',
+        status: '5º semestre',
       },
       courses: [
         { title: 'UI/UX Designer', place: 'EBAC', year: '2025' },
@@ -525,7 +525,7 @@ export const content: Record<Lang, Content> = {
       degree: {
         title: 'Computer Science',
         place: 'Faculdade Ideal Wyden, Belém',
-        status: '4th semester',
+        status: '5th semester',
       },
       courses: [
         { title: 'UI/UX Designer', place: 'EBAC', year: '2025' },
